@@ -1,0 +1,2 @@
+# luaobfuscator
+w
